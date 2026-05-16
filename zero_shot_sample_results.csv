@@ -1,0 +1,501 @@
+Comment,Actual,Top1,Top2,Top3,Top3_Raw
+i feel frightened or anxious,fear,fear,anger,joy,"[
+  {""tag"": ""fear"", ""confidence"": 1.00},
+  {""tag"": ""anger"", ""confidence"": 0.0},
+  {""tag"": ""joy"", ""confidence"": 0.0}
+]"
+i often refer to myself as being weak im not sure what i mean exactly when i say it but i do know that when i reflect on the past two years i feel strong strong and accomplished,joy,anger,fear,joy,"[
+  {""tag"": ""anger"", ""confidence"": 0.00},
+  {""tag"": ""fear"",  ""confidence"": 0.00},
+  {""tag"": ""joy"",   ""confidence"": 1.00}
+]"
+im feeling brave this would be nice with black tips,joy,joy,anger,fear,"[
+  {""tag"": ""joy"", ""confidence"": 1.00},
+  {""tag"": ""anger"", ""confidence"": 0.00},
+  {""tag"": ""fear"",  ""confidence"": 0.00}
+]"
+i think i have a good feel for what players are feeling and i just try to help them to do one thing in life that we all want and thats believe and if you believe strong enough good things can happen washington said,joy,joy,anger,fear,"[
+  {""tag"": ""joy"", ""confidence"": 0.96},
+  {""tag"": ""anger"", ""confidence"": 0.02},
+  {""tag"": ""fear"", ""confidence"": 0.02}
+]"
+i want to do all but i cant help feeling greedy,anger,anger,fear,joy,"[
+  {""tag"": ""anger"", ""confidence"": 0.75},
+  {""tag"": ""fear"", ""confidence"": 0.20},
+  {""tag"": ""joy"", ""confidence"": 0.05}
+]"
+i do know the next time im having a glass of red wine im tossing a big ol ice cube in it and if im feeling really rebellious i may not even swirl the glass or sniff it and i recommend you try the same thing,anger,joy,anger,fear,"[
+  {""tag"": ""joy"", ""confidence"": 0.8},
+  {""tag"": ""anger"", ""confidence"": 0.1},
+  {""tag"": ""fear"",  ""confidence"": 0.1}
+]"
+im feeling indecisive about what i want to do with the rest of my life,fear,fear,anger,joy,"[
+  {""tag"": ""fear"",  ""confidence"": 1.00},
+  {""tag"": ""anger"", ""confidence"": 0.90},
+  {""tag"": ""joy"",   ""confidence"": 0.10}
+]"
+i ever feel anymore is when one of us gets angry,anger,anger,fear,joy,"[
+  {""tag"": ""anger"", ""confidence"": 1.00},
+  {""tag"": ""fear"",  ""confidence"": 0.00},
+  {""tag"": ""joy"",   ""confidence"": 0.00}
+]"
+i feel so vulnerable and yet so protective over her,fear,fear,joy,anger,"[
+  {""tag"": ""fear"", ""confidence"": 0.83},
+  {""tag"": ""joy"",  ""confidence"": 0.13},
+  {""tag"": ""anger"",""confidence"": 0.04}
+]"
+i read several pages and still feel unsure i feel i ve wasted my time and can t engage with the main argument,fear,anger,fear,joy,"[
+  {""tag"": ""anger"", ""confidence"": 0.9},
+  {""tag"": ""fear"",  ""confidence"": 0.05},
+  {""tag"": ""joy"",   ""confidence"": 0.05}
+]"
+i kind of struggled with it though and didnt feel like it was super powerful,joy,fear,anger,joy,"[
+  {""tag"": ""fear"",  ""confidence"": 0.00},
+  {""tag"": ""anger"", ""confidence"": 0.53},
+  {""tag"": ""joy"",   ""confidence"": 0.47}
+]"
+im really just here to write whats on my brain if you want to read it and tell me im crazy stupid boring awesome genius then feel free,joy,joy,anger,fear,"[
+  {""tag"": ""joy"", ""confidence"": 0.99},
+  {""tag"": ""anger"", ""confidence"": 0.01},
+  {""tag"": ""fear"",  ""confidence"": 0.00}
+]"
+i saw i had a direct message dm on twitter from a former friend jeff who i no longer feel friendly toward,joy,anger,fear,joy,"[
+  {""tag"": ""anger"", ""confidence"": 0.85},
+  {""tag"": ""fear"",  ""confidence"": 0.05},
+  {""tag"": ""joy"",   ""confidence"": 0.10}
+]"
+im sorry i have a really bad cold and im feeling bitchy cos i never got to go out drinking myself stupid with my best friends tonight,anger,anger,fear,joy,"[
+  {""tag"": ""anger"", ""confidence"": 0.80},
+  {""tag"": ""fear"", ""confidence"": 0.00},
+  {""tag"": ""joy"", ""confidence"": 0.20}
+]"
+im feeling very uptight right now,fear,anger,fear,joy,"[
+  {""tag"": ""anger"", ""confidence"": 0.87},
+  {""tag"": ""fear"",  ""confidence"": 0.08},
+  {""tag"": ""joy"",   ""confidence"": 0.05}
+]"
+i feel so spiteful towards people sometimes just the way they look makes me want to hurt them,anger,anger,fear,joy,"[
+  {""tag"": ""anger"", ""confidence"": 0.85},
+  {""tag"": ""fear"",  ""confidence"": 0.10},
+  {""tag"": ""joy"",   ""confidence"": 0.05}
+]"
+i feel very relaxed playing with carl clarke says,joy,anger,fear,joy,"[
+  {""tag"": ""anger"", ""confidence"": 0.00},
+  {""tag"": ""fear"",  ""confidence"": 0.00},
+  {""tag"": ""joy"",   ""confidence"": 1.00}
+]"
+i feel angry man named muaz,anger,anger,fear,joy,"[
+  {""tag"": ""anger"",""confidence"": 1.0},
+  {""tag"": ""fear"", ""confidence"": 0.0},
+  {""tag"": ""joy"", ""confidence"": 0.0}
+]"
+when i saw a man hitting a child of years without any consideration,anger,anger,fear,joy,"[
+  {""tag"": ""anger"", ""confidence"": 1.00},
+  {""tag"": ""fear"",  ""confidence"": 0.00},
+  {""tag"": ""joy"",   ""confidence"": 0.00}
+]"
+i am feeling impatient i havent been blogging because each day was pretty similar sleep eat pregnancy pains sleep etc,anger,fear,anger,joy,"[
+  {""tag"": ""fear"", ""confidence"": 0.0},
+  {""tag"": ""anger"", ""confidence"": 0.0},
+  {""tag"": ""joy"", ""confidence"": 0.99}
+]"
+ive been feeling weird because i am weird,fear,joy,fear,anger,"[
+  {""tag"": ""joy"",   ""confidence"": 1.0},
+  {""tag"": ""fear"",  ""confidence"": 0.0},
+  {""tag"": ""anger"", ""confidence"": 0.0}
+]"
+i love feeling like i am truly making a difference in students lives although sometimes i am unsure,fear,joy,anger,fear,"[
+  {""tag"": ""joy"", ""confidence"": 0.80},
+  {""tag"": ""anger"", ""confidence"": 0.20},
+  {""tag"": ""fear"",  ""confidence"": 0.00}
+]"
+i notice myself worrying about him i push that feeling away and replace the thought with something positive or remind myself to let go its out of my control,joy,fear,joy,anger,"[
+  {""tag"": ""fear"",  ""confidence"": 0.92},
+  {""tag"": ""joy"",   ""confidence"": 0.04},
+  {""tag"": ""anger"", ""confidence"": 0.04}
+]"
+i feel like ya allah im scared puff it was fun man then id an idea,fear,fear,joy,anger,"[
+  {""tag"": ""fear"", ""confidence"": 1.00},
+  {""tag"": ""joy"", ""confidence"": 0.5},
+  {""tag"": ""anger"", ""confidence"": 0.5}
+]"
+im deep in a budget spreadsheet i feel that im someplace where i dont do my most creative work,joy,fear,anger,joy,"[
+  {""tag"": ""fear"", ""confidence"": 0.0},
+  {""tag"": ""anger"", ""confidence"": 0.0},
+  {""tag"": ""joy"", ""confidence"": 0.0}
+]"
+i feel with aconfident heart i can be the overcomet that god wants me to be so i am eager to learn,joy,joy,anger,fear,"[
+  {""tag"": ""joy"",   ""confidence"": 0.9},
+  {""tag"": ""anger"", ""confidence"": 0.05},
+  {""tag"": ""fear"",  ""confidence"": 0.05}
+]"
+im a marketer and i couldnt be bothered to investigate further which makes me feel that consumers probably cant be bothered either,anger,anger,fear,joy,"[
+  {""tag"": ""anger"", ""confidence"": 1.0},
+  {""tag"": ""fear"",  ""confidence"": 0.0},
+  {""tag"": ""joy"",   ""confidence"": 0.0}
+]"
+i know i shouldnt be reacting this way to it all but i cant help it and i feel terribly petty and horrid but this is the way im reacting and i have to deal with it,anger,anger,fear,joy,"[
+  {""tag"": ""anger"", ""confidence"": 0.95},
+  {""tag"": ""fear"",  ""confidence"": 0.02},
+  {""tag"": ""joy"",   ""confidence"": 0.03}
+]"
+i continue to feel inspired by the strong runner she has become this year,joy,joy,anger,fear,"[
+  {""tag"": ""joy"",   ""confidence"": 0.88},
+  {""tag"": ""anger"", ""confidence"": 0.02},
+  {""tag"": ""fear"",  ""confidence"": 0.10}
+]"
+i learned in the foundry of my own childhood that humor made a perfect shield for keeping people at bay for helping me conceal my true feelings for lending the appearance of truth to all the lies i would tell about how happy i was and for providing me with the wherewithal to get through each day,joy,fear,anger,joy,"[
+  {""tag"": ""fear"", ""confidence"": 0.85},
+  {""tag"": ""anger"", ""confidence"": 0.10},
+  {""tag"": ""joy"", ""confidence"": 0.05}
+]"
+i will say that a little piece of me feels agitated when i watch discussions on race and there will i style color font family georgia serif font size px line height,fear,anger,fear,joy,"[
+  {""tag"": ""anger"", ""confidence"": 0.8},
+  {""tag"": ""fear"",  ""confidence"": 0.1},
+  {""tag"": ""joy"",   ""confidence"": 0.1}
+]"
+ive decided to intentionally make it easier on myself even though it makes me feel wimpy admitting that is the reason but this girl does have to work a day job,fear,fear,anger,joy,"[
+  {""tag"": ""fear"", ""confidence"": 0.75},
+  {""tag"": ""anger"", ""confidence"": 0.20},
+  {""tag"": ""joy"", ""confidence"": 0.05}
+]"
+i still feel its a little shaky at times and can move into the slightly odd jades hair in particular seems prone to this but generally it works well with spencers writing,fear,joy,fear,anger,"[
+  {""tag"": ""joy"", ""confidence"": 0.99},
+  {""tag"": ""fear"", ""confidence"": 0.01},
+  {""tag"": ""anger"", ""confidence"": 0.00}
+]"
+i read in the book called the mindful woman that every so often throughout your day you should stop and close your eyes and think about anything that you can hear or see or smell or feel its kind of a cool experiment,joy,joy,anger,fear,"[
+  {""tag"": ""joy"", ""confidence"": 0.92}, 
+  {""tag"": ""anger"", ""confidence"": 0.04}, 
+  {""tag"": ""fear"",  ""confidence"": 0.04}
+]"
+i am hating myself at the moment because i feel so hateful to another person,anger,anger,fear,joy,"[
+  {""tag"": ""anger"", ""confidence"": 1.0},
+  {""tag"": ""fear"", ""confidence"": 0.0},
+  {""tag"": ""joy"", ""confidence"": 0.0}
+]"
+i feel thank you everyone for the amazing thoughts and prayers,joy,joy,anger,fear,"[
+  {""tag"": ""joy"",   ""confidence"": 1.00},
+  {""tag"": ""anger"", ""confidence"": 0.00},
+  {""tag"": ""fear"",  ""confidence"": 0.00}
+]"
+i brush it to the side or tuck it behind my ear only to feel a few rebellious strands escape and tickle my cheeks and my lips i realize im not the one in control,anger,joy,anger,fear,"[
+  {""tag"": ""joy"", ""confidence"": 0.81},
+  {""tag"": ""anger"", ""confidence"": 0.15},
+  {""tag"": ""fear"", ""confidence"": 0.04}
+]"
+im feeling a little more hopeful about my future and like matty always says i want my world to get bigger,joy,anger,fear,joy,"[
+  {""tag"": ""anger"", ""confidence"": 0.00},
+  {""tag"": ""fear"",  ""confidence"": 0.00},
+  {""tag"": ""joy"",  ""confidence"": 0.93}
+]"
+i have wasted entirely too much time feeling insecure about my body,fear,anger,fear,joy,"[
+  {""tag"": ""anger"", ""confidence"": 0.80},
+  {""tag"": ""fear"",  ""confidence"": 0.20},
+  {""tag"": ""joy"",   ""confidence"": 0.00}
+]"
+i did feel a little lighter in spirit now that i knew that neither he nor warrick despised me for my incredible naivety and stupidity,anger,fear,joy,anger,"[
+  {""tag"": ""fear"", ""confidence"": 0.00},
+  {""tag"": ""joy"", ""confidence"": 0.85},
+  {""tag"": ""anger"", ""confidence"": 0.15}
+]"
+i find calming about these colors i dunno i guess they feel pleasant as weird as that sounds,joy,joy,anger,fear,"[
+  {""tag"": ""joy"", ""confidence"": 1.00},
+  {""tag"": ""anger"", ""confidence"": 0.00},
+  {""tag"": ""fear"",  ""confidence"": 0.00}
+]"
+i wish that my family and i didnt feel this need to keep her constantly entertained when shes around because shes always bored out of her mind irregardless of what we do with her and doesnt remotely appreciate our efforts to tolerate everything about her but whatever,joy,anger,fear,joy,"[
+  {""tag"": ""anger"", ""confidence"": 0.83},
+  {""tag"": ""fear"",  ""confidence"": 0.04},
+  {""tag"": ""joy"",  ""confidence"": 0.11}
+]"
+i feel so petty getting all worked up about all this stuff but thats not really whats made me the way i am,anger,anger,joy,fear,"[
+  {""tag"": ""anger"", ""confidence"": 0.66},
+  {""tag"": ""joy"", ""confidence"": 0.31},
+  {""tag"": ""fear"", ""confidence"": 0.03}
+]"
+i feel irritated pissed even like when someone wakes me up at that moment when i m on the edge of falling into a deep slumber,anger,anger,fear,joy,"[
+  {""tag"": ""anger"", ""confidence"": 1.0},
+  {""tag"": ""fear"",  ""confidence"": 0.0},
+  {""tag"": ""joy"",   ""confidence"": 0.0}
+]"
+i leave them i feel invigorated,joy,joy,anger,fear,"[
+  {""tag"": ""joy"", ""confidence"": 1.00}, 
+  {""tag"": ""anger"", ""confidence"": 0.00}, 
+  {""tag"": ""fear"", ""confidence"": 0.00}
+]"
+i think im just being stupid feeling nervous,fear,fear,anger,joy,"[
+  {""tag"": ""fear"",  ""confidence"": 0.65},
+  {""tag"": ""anger"", ""confidence"": 0.32},
+  {""tag"": ""joy"",   ""confidence"": 0.03}
+]"
+i am by no means very claustrophobic when crunched up like that i can t help but feel a little agitated,fear,anger,fear,joy,"[
+  {""tag"": ""anger"", ""confidence"": 0.90},
+  {""tag"": ""fear"",  ""confidence"": 0.05},
+  {""tag"": ""joy"",   ""confidence"": 0.05}
+]"
+i still managed to feel tranquil and appreciate this archeological wonder,joy,joy,anger,fear,"[
+  {""tag"": ""joy"", ""confidence"": 0.80},
+  {""tag"": ""anger"", ""confidence"": 0.20},
+  {""tag"": ""fear"",  ""confidence"": 0.00}
+]"
+i got the feeling watching it that only from starting out by making hats for his school friends could one develop such a clever use of resources train tickets doc marten soles barbies and shattered mirrors to name a few,joy,joy,anger,fear,"[
+  {""tag"": ""joy"",   ""confidence"": 1.00},
+  {""tag"": ""anger"", ""confidence"": 0.00},
+  {""tag"": ""fear"",  ""confidence"": 0.00}
+]"
+im sure its because when i am lost i feel like everyone is being hostile toward me and i hate that feeling,anger,fear,anger,joy,"[
+  {""tag"": ""fear"", ""confidence"":  0.9998},
+  {""tag"": ""anger"", ""confidence"":  0.0002},
+  {""tag"": ""joy"",   ""confidence"":  0.0000}
+]"
+i have always loved my jobs and loved to work and i truly feel like being back there with my patients and co workers will do me a lot of good even if it is only for a few weeks,joy,joy,anger,fear,"[
+  {""tag"": ""joy"", ""confidence"": 0.88},
+  {""tag"": ""anger"", ""confidence"": 0.05},
+  {""tag"": ""fear"", ""confidence"": 0.07}
+]"
+i couldn t help but feel slightly intimidated,fear,fear,anger,joy,"[
+  {""tag"": ""fear"", ""confidence"": 0.75},
+  {""tag"": ""anger"", ""confidence"": 0.25},
+  {""tag"": ""joy"", ""confidence"": 0.00}
+]"
+im not dressed up and im already feeling sort of bah humbug today but i am really annoyed at a type today,anger,anger,fear,joy,"[
+  {""tag"": ""anger"", ""confidence"": 0.7},
+  {""tag"": ""fear"",  ""confidence"": 0.3},
+  {""tag"": ""joy"",   ""confidence"": 0.0}
+]"
+i feel afraid to live alone living far from them,fear,fear,anger,joy,"[
+  {""tag"": ""fear"", ""confidence"": 0.94},
+  {""tag"": ""anger"", ""confidence"": 0.06},
+  {""tag"": ""joy"", ""confidence"": 0.00}
+]"
+i wake up feeling fearful and helpless,fear,fear,anger,joy,"[
+  {""tag"": ""fear"", ""confidence"": 0.9},
+  {""tag"": ""anger"", ""confidence"": 0.1},
+  {""tag"": ""joy"", ""confidence"": 0.0}
+]"
+i feel stunningly elegant tonight darling,joy,anger,fear,joy,"[
+  {""tag"": ""anger"", ""confidence"": 0.00},
+  {""tag"": ""fear"",  ""confidence"": 0.01},
+  {""tag"": ""joy"",   ""confidence"": 0.99}
+]"
+i feel so contented just by relieving the scene in my mind,joy,joy,anger,fear,"[
+  {""tag"": ""joy"", ""confidence"": 1.00},
+  {""tag"": ""anger"", ""confidence"": 0.00},
+  {""tag"": ""fear"",  ""confidence"": 0.00}
+]"
+ill even come out of it as one of those people who can have a small piece of dark chocolate here and there and feel completely satisfied when its gone,joy,joy,anger,fear,"[
+  {""tag"": ""joy"",   ""confidence"": 0.80},
+  {""tag"": ""anger"", ""confidence"": 0.15},
+  {""tag"": ""fear"",  ""confidence"": 0.05}
+]"
+i do however feel myself feeling a bit reluctant,fear,joy,fear,anger,"[
+  {""tag"": ""joy"", ""confidence"": 0.00},
+  {""tag"": ""fear"", ""confidence"": 0.00},
+  {""tag"": ""anger"", ""confidence"": 0.50}
+]"
+i feel very vulnerable about sharing things that i write but i hit the publish button anyway,fear,fear,anger,joy,"[
+  {""tag"": ""fear"",  ""confidence"": 1.00},
+  {""tag"": ""anger"", ""confidence"": 0.00},
+  {""tag"": ""joy"",   ""confidence"": 0.00}
+]"
+i was feeling a little adventurous and ordered the seafood paella and lemonade and after the drink arrived i kicked myself as i should have ordered a glass of sangria,joy,regret,regret,fear,"[
+  {""tag"": ""regret"", ""confidence"": 0.00}, 
+  {""tag"": ""regret"", ""confidence"": 0.00}, 
+  {""tag"": ""fear"", ""confidence"": 0.00}
+]"
+i feel like we owe it to each other to be intelligent about our sexual decisions,joy,fear,joy,anger,"[
+  {""tag"": ""fear"",  ""confidence"": 0.00},
+  {""tag"": ""joy"",   ""confidence"": 0.00},
+  {""tag"": ""anger"", ""confidence"": 0.00}
+]"
+im feeling quite joyful today,joy,anger,fear,joy,"[
+  {""tag"": ""anger"", ""confidence"": 0.00},
+  {""tag"": ""fear"",  ""confidence"": 0.00},
+  {""tag"": ""joy"",   ""confidence"": 1.00}
+]"
+heated discussion with spouse concerning new house,anger,anger,fear,joy,"[
+  {""tag"": ""anger"", ""confidence"": 0.85},
+  {""tag"": ""fear"",  ""confidence"": 0.05},
+  {""tag"": ""joy"",   ""confidence"": 0.10}
+]"
+i was feeling pretty well in mid october,joy,anger,fear,joy,"[
+  {""tag"": ""anger"", ""confidence"": 0.00},
+  {""tag"": ""fear"",  ""confidence"": 0.00},
+  {""tag"": ""joy"",   ""confidence"": 0.0}
+]"
+i don t feel like i have a cold i just feel sick,anger,joy,fear,anger,"[
+  {""tag"": ""joy"", ""confidence"": 0.00},
+  {""tag"": ""fear"",  ""confidence"": 0.00},
+  {""tag"": ""anger"", ""confidence"": 0.01}
+]"
+i feel its rude to take someone s photo but rather that i feel awkward asking to take the photo,anger,anger,fear,joy,"[
+  {""tag"": ""anger"", ""confidence"": 0.67},
+  {""tag"": ""fear"", ""confidence"": 0.33},
+  {""tag"": ""joy"", ""confidence"": 0.00}
+]"
+i also feel like i was being way too irritable today,anger,anger,fear,joy,"[
+  {""tag"": ""anger"", ""confidence"": 0.75},
+  {""tag"": ""fear"",  ""confidence"": 0.00},
+  {""tag"": ""joy"",   ""confidence"": 0.25}
+]"
+i now use it not just at the end of yoga practice but also at the beginning or ending of a meditation or whenever i feel the need to offer myself an acknowledgment and reminder of my own divine origins,joy,joy,anger,fear,"[
+  {""tag"": ""joy"", ""confidence"": 0.999999},
+  {""tag"": ""anger"", ""confidence"": 0.00},
+  {""tag"": ""fear"",  ""confidence"": 0.00}
+]"
+i feel i am determined to regain my routine i once had and of which i was so proud,joy,joy,fear,anger,"[
+  {""tag"": ""joy"", ""confidence"": 0.80},
+  {""tag"": ""fear"", ""confidence"": 0.15},
+  {""tag"": ""anger"", ""confidence"": 0.05}
+]"
+i feel like i need to do something to change this vicious cycle of being good and letting cravings drive me to madness and binging,anger,anger,fear,joy,"[
+  {""tag"": ""anger"", ""confidence"": 0.89},
+  {""tag"": ""fear"",  ""confidence"": 0.05},
+  {""tag"": ""joy"",   ""confidence"": 0.06}
+]"
+i feel any team pretty dangerous in playoffs york left wing ruslan fedotenko notes said,anger,joy,anger,fear,"[
+  {""tag"": ""joy"", ""confidence"": 0.67},
+  {""tag"": ""anger"", ""confidence"": 0.33},
+  {""tag"": ""fear"", ""confidence"": 0.00}
+]"
+i hope that you realize how such little effort is required to make a person feel better about themselves or their situation whether its me a family member a college or high school friend a neighbor down the street or even a complete stranger,joy,anger,fear,joy,"[
+  {""tag"": ""anger"", ""confidence"": 0.00},
+  {""tag"": ""fear"",  ""confidence"": 0.00},
+  {""tag"": ""joy"",   ""confidence"": 0.94}
+]"
+i carry the usual guilt of feeling selfish and self centered if i spend time or anything on myself,anger,fear,anger,joy,"[
+  {""tag"": ""fear"",  ""confidence"": 0.00},
+  {""tag"": ""anger"", ""confidence"": 0.93},
+  {""tag"": ""joy"",   ""confidence"": 0.07}
+]"
+i press play and yeah i watch my movie about five times in a row right then and there i feel satisfied and cant wait to share what i made with my friends,joy,joy,joy,joy,"[
+  {""tag"": ""joy"", ""confidence"": 0.95},
+  {""tag"": ""joy"", ""confidence"": 0.93},
+  {""tag"": ""joy"", ""confidence"": 0.88}
+]"
+i cant help but feel a bi jealous of their professional organization good support system and comfortable living situation,anger,fear,joy,anger,"[
+  {""tag"": ""fear"",  ""confidence"": 0.00},
+  {""tag"": ""joy"",   ""confidence"": 0.25},
+  {""tag"": ""anger"", ""confidence"": 0.75}
+]"
+i really feel i was wronged as a patient,anger,anger,fear,joy,"[
+  {""tag"": ""anger"", ""confidence"": 0.999},
+  {""tag"": ""fear"",  ""confidence"": 0.001},
+  {""tag"": ""joy"",   ""confidence"": 0.000}
+]"
+i started feeling festive a little early this year,joy,anger,fear,joy,"[
+  {""tag"": ""anger"", ""confidence"": 0.00},
+  {""tag"": ""fear"",  ""confidence"": 0.00},
+  {""tag"": ""joy"",   ""confidence"": 0.98}
+]"
+i can feel the gap it feels like rich people status and poor people status,joy,anger,fear,joy,"[
+  {""tag"": ""anger"", ""confidence"": 0.73},
+  {""tag"": ""fear"",  ""confidence"": 0.14},
+  {""tag"": ""joy"",   ""confidence"": 0.13}
+]"
+i have been taking alot of xanax lately and mixing meds together to feel mellow enough to deal with the world,joy,fear,anger,joy,"[
+  {""tag"": ""fear"", ""confidence"": 0.98},
+  {""tag"": ""anger"", ""confidence"": 0.02},
+  {""tag"": ""joy"", ""confidence"": 0.00}
+]"
+i feel virtuous as ive already done more on it this week than i have for several months,joy,joy,anger,fear,"[
+  {""tag"": ""joy"", ""confidence"": 1.00},
+  {""tag"": ""anger"", ""confidence"": 0.00},
+  {""tag"": ""fear"",  ""confidence"": 0.00}
+]"
+i feel like i am i the only one out there who is as angry as i am about suffering such loss about stupid cancer about unfairness about what is even though nothing about it is right,anger,anger,fear,joy,"[
+  {""tag"": ""anger"", ""confidence"": 1.0},
+  {""tag"": ""fear"",  ""confidence"": 0.0},
+  {""tag"": ""joy"",   ""confidence"": 0.0}
+]"
+i dont and i feel so god damn selfish for continuing to hurt myself all the time,anger,anger,fear,joy,"[
+  {""tag"": ""anger"", ""confidence"": 1.00},
+  {""tag"": ""fear"", ""confidence"": 0.00},
+  {""tag"": ""joy"", ""confidence"": 0.00}
+]"
+i feel like i should rely entirelly on gods word yet i am impatient to wait,anger,fear,anger,joy,"[
+  {""tag"": ""fear"", ""confidence"": 0.8},
+  {""tag"": ""anger"", ""confidence"": 0.2},
+  {""tag"": ""joy"", ""confidence"": 0.0}
+]"
+i feel like this little innocent helpless person needs me and i guess i like to be needed,joy,joy,fear,anger,"[
+  {""tag"": ""joy"",   ""confidence"": 1.00},
+  {""tag"": ""fear"",  ""confidence"": 0.00},
+  {""tag"": ""anger"", ""confidence"": 0.00}
+]"
+i was feeling very stressed with all that i had to get accomplished in the little amount of time that i had,anger,fear,anger,joy,"[
+  {""tag"": ""fear"", ""confidence"": 0.00},
+  {""tag"": ""anger"", ""confidence"": 0.95},
+  {""tag"": ""joy"", ""confidence"": 0.05}
+]"
+im feeling very grumpy this week but its not just my annual outbreak of ptpt pre te pouhere tension there has surely been a great deal to be grumpy about this week,anger,anger,fear,joy,"[
+  {""tag"": ""anger"", ""confidence"": 1.00},
+  {""tag"": ""fear"",  ""confidence"": 0.00},
+  {""tag"": ""joy"",   ""confidence"": 0.00}
+]"
+im so stoned on endorphin that all i can feel is my leg muscles seizing into petrified meat,fear,fear,anger,joy,"[
+  {""tag"": ""fear"",  ""confidence"": 0.70},
+  {""tag"": ""anger"", ""confidence"": 0.25},
+  {""tag"": ""joy"",   ""confidence"": 0.05}
+]"
+im feeling adventurous and my laundry hamper,joy,joy,anger,fear,"[
+  {""tag"": ""joy"",   ""confidence"": 1.00},
+  {""tag"": ""anger"", ""confidence"": 0.00},
+  {""tag"": ""fear"",  ""confidence"": 0.00}
+]"
+i realized today that i dont know what i want and thats the primary reason why i feel so dissatisfied so often,anger,fear,anger,joy,"[
+  {""tag"": ""fear"",  ""confidence"": 0.33},
+  {""tag"": ""anger"", ""confidence"": 0.64},
+  {""tag"": ""joy"",   ""confidence"": 0.03}
+]"
+i was overcome with heat and i started feeling very weird,fear,fear,anger,joy,"[
+  {""tag"": ""fear"",  ""confidence"": 0.8},
+  {""tag"": ""anger"", ""confidence"": 0.2},
+  {""tag"": ""joy"",   ""confidence"": 0.00}
+]"
+i feel optimistic that he ll settle in before too long once we ve arrived,joy,joy,anger,fear,"[
+  {""tag"": ""joy"", ""confidence"": 1.00},
+  {""tag"": ""anger"", ""confidence"": 0.00},
+  {""tag"": ""fear"",  ""confidence"": 0.00}
+]"
+i feel like i am despised,anger,anger,fear,joy,"[
+  {""tag"": ""anger"", ""confidence"": 0.9},
+  {""tag"": ""fear"",  ""confidence"": 0.05},
+  {""tag"": ""joy"",   ""confidence"": 0.05}
+]"
+i straight away started to feel my blood boil anger coming over me and that very nerve getting agitated,anger,anger,fear,joy,"[
+  {""tag"": ""anger"", ""confidence"": 1.00},
+  {""tag"": ""fear"",  ""confidence"": 0.00},
+  {""tag"": ""joy"",   ""confidence"": 0.00}
+]"
+i got the feeling she hated that that i would not admit it let it in i know ive hated every single obstacle that kept it from her every single leaden block that kept being placed in our once clear path to one anothers arms,anger,anger,fear,joy,"[
+  {""tag"": ""anger"", ""confidence"": 0.8},
+  {""tag"": ""fear"",  ""confidence"": 0.1},
+  {""tag"": ""joy"",   ""confidence"": 0.1}
+]"
+i am feeling shaky and weak,fear,fear,anger,joy,"[
+  {""tag"": ""fear"", ""confidence"": 0.9},
+  {""tag"": ""anger"", ""confidence"": 0.1},
+  {""tag"": ""joy"", ""confidence"": 0.0}
+]"
+i am feeling weird and feel wanna know,fear,joy,fear,anger,"[
+  {""tag"": ""joy"",   ""confidence"": 0.33},
+  {""tag"": ""fear"",  ""confidence"": 0.22},
+  {""tag"": ""anger"", ""confidence"": 0.44}
+]"
+i go to the range i feel like im like russell crowe in robin hood or merida in brave,joy,joy,anger,fear,"[
+  {""tag"": ""joy"", ""confidence"": 0.87},
+  {""tag"": ""anger"", ""confidence"": 0.04},
+  {""tag"": ""fear"",  ""confidence"": 0.09}
+]"
+i hope that you feeling fine well i wanna say happy birthday and that you realize your dreams and you always be happy because you are a perfect person and you deserves the best,joy,joy,anger,fear,"[
+  {""tag"": ""joy"", ""confidence"": 0.99},
+  {""tag"": ""anger"", ""confidence"": 0.01},
+  {""tag"": ""fear"",  ""confidence"": 0.00}
+]"
+i only have a couple of things left to make and at the start of december i am done and feeling smug,joy,joy,fear,anger,"[
+  {""tag"": ""joy"", ""confidence"": 0.95},
+  {""tag"": ""fear"", ""confidence"": 0.00},
+  {""tag"": ""anger"", ""confidence"": 0.05}
+]"
